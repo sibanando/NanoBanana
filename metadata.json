@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editor",
+  "description": "An intuitive web application that uses Google's Gemini Nano Banana model to edit photos based on text prompts. Users can upload an image, provide an editing instruction, and receive an AI-generated result.",
+  "requestFramePermissions": []
+}
